@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.0.8",
-  "description": "Hermes Desktop remote-only build 1.0.8 (unofficial, no local agent) from the official release v1.0.8",
+  "version": "1.1.0",
+  "description": "Hermes Desktop remote-only build 1.1.0 (unofficial, no local agent) from the official release v1.1.0",
   "homepage": "https://github.com/NousResearch/hermes-agent",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/shanto/hermes-desktop-light/releases/download/v1.0.8/hermes-desktop-light-1.0.8-windows-x64.zip",
-      "hash": "ee939c06ca5a048541db36c47452841a3246c73f125fd503a818b43ca0151059"
+      "url": "https://github.com/shanto/hermes-desktop-light/releases/download/v1.1.0/hermes-desktop-light-1.1.0-windows-x64.zip",
+      "hash": "83c8ace383daf7319cf633c3ecb7c084c0774df0f99dd774b43c3b30e8e7e539"
     }
   },
   "shortcuts": [
@@ -31,5 +31,5 @@
       }
     }
   },
-  "notes": "Unofficial unsigned x64 build of Hermes Desktop with no local Python and no local agent: connect it to a Hermes gateway you already run. Upstream does not produce or support this package (source release v1.0.8)."
+  "notes": "Unofficial unsigned x64 build of Hermes Desktop with no local Python and no local agent: connect it to a Hermes gateway you already run. Upstream does not produce or support this package (source release v1.1.0)."
 }
